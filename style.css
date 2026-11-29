@@ -516,3 +516,86 @@ html, body {
 .qul, .rest {
     font-family: 'AmiriLocal', serif;
 }
+
+.collection-container {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.collection-button {
+    width: 85%;
+    max-width: 320px;
+    height: 60px;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.7);
+    background: linear-gradient(145deg, #ffffff, #d9f5df);
+    color: #176b3a;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 8px 25px rgba(0,100,50,0.2);
+    cursor: pointer;
+}
+
+.collection-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 320px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    z-index: 9999;
+    outline: 1px solid rgba(255,255,255,0.4);
+}
+
+.collection-popup h3 {
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.collection-popup button:not(.close-collection) {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 13px;
+    border: none;
+    border-radius: 15px;
+    background: #e3f5e8;
+    color: #176b3a;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.close-collection {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    width: 28px;
+    height: 28px;
+    border: 1px solid rgba(23,107,58,0.15);
+    border-radius: 50%;
+    background: rgba(217,245,223,0.8);
+    color: #176b3a;
+    font-size: 19px;
+    line-height: 26px;
+    padding: 0;
+    cursor: pointer;
+}
+
+.collection-blur {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 50, 30, 0.12);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    z-index: 9998;
+}
