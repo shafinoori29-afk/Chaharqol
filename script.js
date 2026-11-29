@@ -76,3 +76,23 @@ function goHome() {
     document.getElementById("home").style.display = "grid";
     window.scrollTo(0, 0);
 }
+
+function openCollection() {
+    document.getElementById("collectionBlur").style.display = "block";
+    document.getElementById("collectionPopup").style.display = "block";
+}
+
+function closeCollection() {
+    document.getElementById("collectionBlur").style.display = "none";
+    document.getElementById("collectionPopup").style.display = "none";
+}
+
+
+
+function goToAyat() {
+    window.location.href = "https://shafinoori29-afk.github.io/Ayut-Alkursi/";
+}
+
+function goToYasin() {
+    window.location.href = "https://shafinoori29-afk.github.io/sorah-yasin/";
+}
