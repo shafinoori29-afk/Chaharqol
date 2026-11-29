@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>نورالهدی | چهار قُل</title>
-<meta name="description" content="چهار سوره پرفضیلت قرآن کریم؛ سوره کافرون، اخلاص، فلق و ناس در سایت نورالهدی با طراحی زیبا و متن عربی خوانا.">
+  <meta name="description" content="چهار سوره پرفضیلت قرآن کریم؛ سوره کافرون، اخلاص، فلق و ناس در سایت نورالهدی با طراحی زیبا و متن عربی خوانا.">
 <meta name="keywords" content="چهار قل، سوره چهار قل، سوره اخلاص، سوره فلق، سوره ناس، نورالهدی">
 <meta name="robots" content="index, follow">
   
@@ -19,6 +19,7 @@
 </head>
 
 <body>
+  
   <div id="welcome">
     <h1>نورالهدی</h1>
     <p>طراح سایت: تیم نورالهدی</p>
@@ -30,6 +31,24 @@
     <h1>نورالهدی</h1>
     <p>چهار قُل | نور قرآن، آرامش دل</p>
 </header>
+  
+  <div class="collection-container">
+    <button class="collection-button" onclick="openCollection()">
+        مجموعه قرآنی نورالهدی
+    </button>
+</div>
+  
+  <div id="collectionBlur" class="collection-blur"
+     onclick="closeCollection()"></div>
+  
+
+<div id="collectionPopup" class="collection-popup">
+    <button onclick="closeCollection()" class="close-collection">×</button>
+    <h3>مجموعه قرآنی نورالهدی</h3>
+
+    <button onclick="goToAyat()">آیت‌الکرسی</button>
+    <button onclick="goToYasin()">سوره یَس</button>
+</div>
 
 
 <main id="home" class="surahs">
