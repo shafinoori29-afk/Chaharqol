@@ -94,5 +94,5 @@ function goToAyat() {
 }
 
 function goToYasin() {
-    window.location.href = "https://shafinoori29-afk.github.io/sorah-yasin/";
+    window.location.href = "https://shafinoori29-afk.github.io/yasin/";
 }
